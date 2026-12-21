@@ -1,8 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  cacheComponents: false,
+  partialPrefetching: false,
+  allowedDevOrigins: ['192.168.1.*', 'localhost:3000'],
   turbopack: {
     rules: {
       "*.css": {
