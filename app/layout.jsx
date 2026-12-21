@@ -12,20 +12,20 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  // metadataBase: new URL(
-  //   process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
-  // ),
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
+  ),
   title: "Junaid Parkar - Portfolio",
   description:
     "Created by precision, crafted with care. Explore the portfolio of Junaid Parkar, a passionate developer and designer.",
-  // openGraph: {
-  //   title: "Junaid Parkar",
-  //   description:
-  //     "Created by precision, crafted with care. Explore the portfolio of Junaid Parkar, a passionate developer and designer.",
-  //   images: ["/icon.jpeg"],
-  //   url: "https://yoursite.com",
-  //   type: "website",
-  // },
+  openGraph: {
+    title: "Junaid Parkar",
+    description:
+      "Created by precision, crafted with care. Explore the portfolio of Junaid Parkar, a passionate developer and designer.",
+    images: ["/icon.jpeg"],
+    url: "https://yoursite.com",
+    type: "website",
+  },
   icons: {
     icon: "/icon.ico",
   },

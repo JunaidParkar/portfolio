@@ -4,6 +4,10 @@ const nextConfig = {
   cacheComponents: false,
   partialPrefetching: false,
   allowedDevOrigins: ['192.168.1.*', 'localhost:3000'],
+  output: "export",
+  images: {
+    unoptimized: true,
+  },
   turbopack: {
     rules: {
       "*.css": {
