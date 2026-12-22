@@ -23,7 +23,7 @@ export const metadata = {
     description:
       "Created by precision, crafted with care. Explore the portfolio of Junaid Parkar, a passionate developer and designer.",
     images: ["/icon.jpeg"],
-    url: "https://yoursite.com",
+    url: "https://junaid-parkar.web.app",
     type: "website",
   },
   icons: {

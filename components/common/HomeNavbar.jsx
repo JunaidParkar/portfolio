@@ -26,9 +26,9 @@ const Navbar = () => {
         element.scrollIntoView({ behavior: "smooth" });
       }
     }
-    // If we are on a different page (like /login), we do NOT prevent default, 
+    // If we are on a different page (like /login), we do NOT prevent default,
     // letting Next.js navigate to /#section naturally.
-    
+
     setIsOpen(false); // Close mobile menu
   };
 
@@ -36,14 +36,10 @@ const Navbar = () => {
     <div className="fixed top-0 left-0 backdrop-blur-3xl right-0 z-[1]">
       <nav className="bg-bg-base/80 border-b border-border-subtle transition-all">
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-          
           <Link
             href="/"
-            className="text-xl font-bold tracking-wider text-text-primary flex items-center gap-2"
+            className="text-2xl font-bold tracking-wider text-text-primary flex items-center gap-2"
           >
-            <span className="w-8 h-8 rounded-full bg-text-primary text-bg-base hidden md:flex items-center justify-center text-sm">
-              J
-            </span>
             Junaid Parkar
           </Link>
 
@@ -62,7 +58,7 @@ const Navbar = () => {
               ))}
             </div>
             <div className="h-4 w-px bg-border-subtle"></div>
-            
+
             <Link
               href="/login"
               className="text-sm font-medium text-bg-base bg-accent-primary hover:bg-accent-hover px-4 py-2 rounded-full transition-colors"

@@ -2,6 +2,7 @@
 
 import Navbar from "@/components/common/HomeNavbar";
 import CursorClient from "@/components/cursor";
+import { Search, X } from "lucide-react";
 import React from "react";
 
 const ContourArt = () => {
@@ -64,7 +65,30 @@ const Page = () => {
           </header>
         </div>
         {/* main section starts here */}
-        <div className="h-max pt-45 max-w-350 mx-auto px-6"></div>
+        <div className="h-max pt-20 max-w-350 mx-auto bg-amber-200">
+          <div className="w-full h-max flex justify-evenly items-center gap-6 bg-gray-500">
+            <div className="w-[50%] h-full bg-green-400">
+              <h3 className="text-text-primary text-xl font-bold tracking-tight">
+                The Collections
+              </h3>
+              <p className="text-text-secondary text-md font-medium tracking-tight">
+                Showing 1-10 out of 40 poems
+              </p>
+            </div>
+            <div className="w-[50%] h-full bg-green-400">
+              <div className="flex gap-[10px] items-center bg-background">
+                <Search />
+                <input
+                  type="text"
+                  name="search"
+                  id="search"
+                  placeholder="Search poems..."
+                />
+                <X />
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </>
   );
