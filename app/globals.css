@@ -119,6 +119,9 @@
   --animate-marquee: marquee 15s linear infinite;
   --animate-spin: spin 10s linear infinite;
 
+  --breakpoint-850: 850px;
+  --breakpoint-450: 450px;
+
   /* Define the keyframes for the marquee */
   @keyframes marquee {
     0% {

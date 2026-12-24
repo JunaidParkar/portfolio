@@ -3,7 +3,7 @@
 import Navbar from "@/components/common/HomeNavbar";
 import CursorClient from "@/components/cursor";
 import { Search, X } from "lucide-react";
-import React from "react";
+import React, { useState } from "react";
 
 const ContourArt = () => {
   return (
@@ -30,6 +30,8 @@ const ContourArt = () => {
 };
 
 const Page = () => {
+  const [searchText, setSearchText] = useState("");
+
   return (
     <>
       <CursorClient cursor="cursor-element" />
@@ -65,26 +67,33 @@ const Page = () => {
           </header>
         </div>
         {/* main section starts here */}
-        <div className="h-max pt-20 max-w-350 mx-auto bg-amber-200">
-          <div className="w-full h-max flex justify-evenly items-center gap-6 bg-gray-500">
-            <div className="w-[50%] h-full bg-green-400">
-              <h3 className="text-text-primary text-xl font-bold tracking-tight">
+        <div className="h-max pt-20 max-w-350 mx-auto">
+          <div className="w-full h-max flex justify-start items-start flex-col 850:flex-row 850:justify-evenly 850:items-center gap-6 px-6">
+            <div className="w-full 850:w-[50%] h-full">
+              <h1 className="text-text-primary text-2xl sm:text-3xl font-bold tracking-tight">
                 The Collections
-              </h3>
+              </h1>
               <p className="text-text-secondary text-md font-medium tracking-tight">
                 Showing 1-10 out of 40 poems
               </p>
             </div>
-            <div className="w-[50%] h-full bg-green-400">
-              <div className="flex gap-[10px] items-center bg-background">
-                <Search />
+            <div className="w-full 850:w-[50%] h-full flex justify-start 850:justify-end">
+              <div className="w-full 850:w-auto flex gap-[10px] items-center bg-card border-[1px] border-border 450:h-[50px] px-[15px] 450:px-[20px] py-[10px] rounded-[40px]">
                 <input
                   type="text"
                   name="search"
                   id="search"
                   placeholder="Search poems..."
+                  value={searchText ?? ""}
+                  onChange={(e) => setSearchText(e.target.value)}
+                  className="h-[20px] 450:h-[25px] text-[15px] 450:text-[20px] tracking-tight outline-0 w-full 450:w-[300px]"
                 />
-                <X />
+                <Search size={20} />
+                <X
+                  size={20}
+                  onClick={() => setSearchText("")}
+                  className={`${searchText ? "block" : "hidden"} cursor-pointer`}
+                />
               </div>
             </div>
           </div>
